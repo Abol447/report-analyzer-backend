@@ -1,0 +1,35 @@
+{
+  "status": "implemented",
+  "source_html": "career_project/templates/index.html",
+  "source_field_count": 19,
+  "fields": [
+    {"html": "Age", "destination": "career_submissions.age", "required": true, "range": [15, 90]},
+    {"html": "Gender", "destination": "career_submissions.gender", "required": true, "options": ["Male", "Female", "Other"]},
+    {"html": "Location", "destination": "career_submissions.location", "required": true},
+    {"html": "Highest_qualification", "destination": "career_submissions.highest_qualification", "required": true, "options": ["High School", "Associate", "Bachelor's", "Master's", "PhD"]},
+    {"html": "Stream", "destination": "career_submissions.stream", "required": true},
+    {"html": "Current_Academic_Level", "destination": "career_submissions.current_academic_level", "required": true},
+    {"html": "Average_CGPA_Percentage", "destination": "career_submissions.average_value + average_scale", "required": true, "new_input_needed": "Explicitly choose a 4, 20 or 100 scale"},
+    {"html": "Technical_Skills", "destination": "career_submission_skills[category=technical]", "required": true},
+    {"html": "Soft_Skills", "destination": "career_submission_skills[category=soft]", "required": true},
+    {"html": "Languages_Known", "destination": "career_submission_languages", "required": true},
+    {"html": "Certifications", "destination": "career_submission_certifications", "required": false},
+    {"html": "Fields_of_Interest", "destination": "career_submission_interests", "required": true},
+    {"html": "Preferred_Work_Style", "destination": "career_submissions.preferred_work_style", "required": true, "options": ["Remote", "Hybrid", "On-site"]},
+    {"html": "Work_Type_Interest", "destination": "career_submissions.work_type_interest", "required": true, "options": ["Full-time", "Part-time", "Freelance", "Internship"]},
+    {"html": "Past_Jobs_Internships", "destination": "career_submissions.past_jobs_internships", "required": false},
+    {"html": "Achievements", "destination": "career_submissions.achievements", "required": false},
+    {"html": "Skills_Gained", "destination": "career_submission_skills[category=gained]", "required": false},
+    {"html": "Willing_to_Relocate", "destination": "career_submissions.willing_to_relocate", "required": true, "options": ["Yes", "No", "Maybe"]},
+    {"html": "Suggested_Career_Path", "destination": "career_submissions.target_career_path", "required": true, "meaning": "User-declared target; not an AI recommendation or verified employment outcome"}
+  ],
+  "support_fields": ["id", "user_id", "revision", "form_version", "confirmed_at", "average_scale", "submission_id", "position", "normalized_name", "category"],
+  "confirmation": "Draft form data remains in the browser. Explicit confirmation atomically inserts the submission and children. Never auto-insert OCR results.",
+  "excel_export": {
+    "columns": "Use the original 19 HTML names and their original order",
+    "default_rows": "Latest confirmed revision per user",
+    "list_values": "Aggregate each child list independently in original position order",
+    "average": "Include a separate Average_Scale column to disambiguate the numeric value; exact 19-column legacy export must use a documented single common scale",
+    "ownership": "Users access their own records; an all-user dataset export needs separately authorized access"
+  }
+}

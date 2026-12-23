@@ -1,0 +1,121 @@
+{
+  "id": "riasec-checklist",
+  "version": "1.0.0",
+  "title": {"fa": "پرسش‌نامهٔ علاقه‌های شغلی هالند", "en": "RIASEC Career Interest Checklist"},
+  "question_count": 60,
+  "source": {
+    "type": "user_supplied_screenshot",
+    "filename": "codex-clipboard-9e5a772c-c2e8-42ea-9262-1ddbc1422099.png",
+    "reference_url": "https://www.onetcenter.org/IP.html",
+    "license_url": "https://www.onetcenter.org/license_tools.html",
+    "license": "O*NET Tools Developer License",
+    "attribution": "Includes information from the O*NET Career Exploration Tools by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). O*NET® is a trademark of USDOL/ETA. The Report Analyzer project translated and organized this content. USDOL/ETA has not approved, endorsed, or tested these modifications.",
+    "transcription_note": "English items transcribed from the supplied image, within each category: left column top-to-bottom, then right column top-to-bottom. IDs are project identifiers, not official O*NET item numbers. The complete original PDF and its edition have not been independently verified."
+  },
+  "translation": {"language": "fa", "status": "project_translation_not_validated", "official": false},
+  "notice": {
+    "fa": "ترجمهٔ فارسی توسط پروژه تهیه شده و هنوز اعتبارسنجی نشده است. این نسخه ابزار تشخیص شخصیت، سنجش توانایی یا تعیین قطعی شغل نیست. شمارش علاقه‌ها از قالب تیک‌زدنی تصویر پیروی می‌کند و معادل نمره‌گذاری نسخهٔ آنلاین O*NET نیست.",
+    "en": "The Persian text is an unvalidated project translation. This version does not diagnose personality, measure ability, or determine a career. Interest counts follow the supplied checkbox worksheet, not the online O*NET scoring method."
+  },
+  "instructions": {
+    "fa": "برای هر فعالیت مشخص کنید آیا به انجام آن علاقه دارید یا نه. پاسخ درست یا غلط وجود ندارد. میزان علاقهٔ خود را در نظر بگیرید، نه مهارت فعلی‌تان را. پاسخ همهٔ موارد را صریحاً انتخاب کنید.",
+    "en": "For each activity, indicate whether you are interested in doing it. There are no right or wrong answers. Consider your interest rather than your current skill. Explicitly answer every item."
+  },
+  "response_options": [
+    {"value": true, "label": {"fa": "علاقه دارم", "en": "Interested"}},
+    {"value": false, "label": {"fa": "علاقه ندارم", "en": "Not interested"}}
+  ],
+  "scoring": {"method": "checklist-count-v1", "min_per_category": 0, "max_per_category": 10, "unanswered_is_false": false},
+  "categories": [
+    {
+      "code": "R", "title": {"fa": "واقع‌گرا", "en": "Realistic"},
+      "questions": [
+        {"id": "R01", "position": 1, "text": {"en": "Build kitchen cabinets", "fa": "ساخت کابینت آشپزخانه"}},
+        {"id": "R02", "position": 2, "text": {"en": "Lay brick or tile", "fa": "آجرچینی یا کاشی‌کاری"}},
+        {"id": "R03", "position": 3, "text": {"en": "Repair household appliances", "fa": "تعمیر لوازم خانگی"}},
+        {"id": "R04", "position": 4, "text": {"en": "Raise fish in a fish hatchery", "fa": "پرورش ماهی در مرکز تکثیر و پرورش ماهی"}},
+        {"id": "R05", "position": 5, "text": {"en": "Assemble electronic parts", "fa": "مونتاژ قطعات الکترونیکی"}},
+        {"id": "R06", "position": 6, "text": {"en": "Drive a truck to deliver packages to offices and homes", "fa": "رانندگی کامیون برای تحویل بسته‌ها به اداره‌ها و خانه‌ها"}},
+        {"id": "R07", "position": 7, "text": {"en": "Test the quality of parts before shipment", "fa": "آزمایش کیفیت قطعات پیش از ارسال"}},
+        {"id": "R08", "position": 8, "text": {"en": "Repair and install locks", "fa": "تعمیر و نصب قفل"}},
+        {"id": "R09", "position": 9, "text": {"en": "Set up and operate machines to make products", "fa": "راه‌اندازی و کار با دستگاه‌ها برای تولید محصول"}},
+        {"id": "R10", "position": 10, "text": {"en": "Put out forest fires", "fa": "خاموش‌کردن آتش‌سوزی‌های جنگلی"}}
+      ]
+    },
+    {
+      "code": "I", "title": {"fa": "پژوهشگر", "en": "Investigative"},
+      "questions": [
+        {"id": "I01", "position": 1, "text": {"en": "Develop a new medicine", "fa": "توسعهٔ یک داروی جدید"}},
+        {"id": "I02", "position": 2, "text": {"en": "Study ways to reduce water pollution", "fa": "مطالعهٔ روش‌های کاهش آلودگی آب"}},
+        {"id": "I03", "position": 3, "text": {"en": "Conduct chemical experiments", "fa": "انجام آزمایش‌های شیمیایی"}},
+        {"id": "I04", "position": 4, "text": {"en": "Study the movement of planets", "fa": "مطالعهٔ حرکت سیاره‌ها"}},
+        {"id": "I05", "position": 5, "text": {"en": "Examine blood samples using a microscope", "fa": "بررسی نمونه‌های خون با میکروسکوپ"}},
+        {"id": "I06", "position": 6, "text": {"en": "Investigate the cause of a fire", "fa": "بررسی علت آتش‌سوزی"}},
+        {"id": "I07", "position": 7, "text": {"en": "Develop a way to better predict the weather", "fa": "توسعهٔ روشی برای پیش‌بینی بهتر آب‌وهوا"}},
+        {"id": "I08", "position": 8, "text": {"en": "Work in a biology lab", "fa": "کار در آزمایشگاه زیست‌شناسی"}},
+        {"id": "I09", "position": 9, "text": {"en": "Invent a replacement for sugar", "fa": "ابداع جایگزینی برای شکر"}},
+        {"id": "I10", "position": 10, "text": {"en": "Do laboratory tests to identify diseases", "fa": "انجام آزمایش‌های آزمایشگاهی برای شناسایی بیماری‌ها"}}
+      ]
+    },
+    {
+      "code": "A", "title": {"fa": "هنری", "en": "Artistic"},
+      "questions": [
+        {"id": "A01", "position": 1, "text": {"en": "Write books or plays", "fa": "نوشتن کتاب یا نمایش‌نامه"}},
+        {"id": "A02", "position": 2, "text": {"en": "Play a musical instrument", "fa": "نواختن ساز موسیقی"}},
+        {"id": "A03", "position": 3, "text": {"en": "Compose or arrange music", "fa": "آهنگ‌سازی یا تنظیم موسیقی"}},
+        {"id": "A04", "position": 4, "text": {"en": "Draw pictures", "fa": "کشیدن نقاشی"}},
+        {"id": "A05", "position": 5, "text": {"en": "Create special effects for movies", "fa": "ساخت جلوه‌های ویژه برای فیلم‌ها"}},
+        {"id": "A06", "position": 6, "text": {"en": "Paint sets for plays", "fa": "رنگ‌آمیزی دکور نمایش‌ها"}},
+        {"id": "A07", "position": 7, "text": {"en": "Write scripts for movies or television shows", "fa": "نوشتن فیلم‌نامه برای فیلم‌ها یا برنامه‌های تلویزیونی"}},
+        {"id": "A08", "position": 8, "text": {"en": "Perform jazz or tap dance", "fa": "اجرای رقص جَز یا تَپ"}},
+        {"id": "A09", "position": 9, "text": {"en": "Sing in a band", "fa": "خوانندگی در یک گروه موسیقی"}},
+        {"id": "A10", "position": 10, "text": {"en": "Edit movies", "fa": "تدوین فیلم"}}
+      ]
+    },
+    {
+      "code": "S", "title": {"fa": "اجتماعی", "en": "Social"},
+      "questions": [
+        {"id": "S01", "position": 1, "text": {"en": "Teach an individual an exercise routine", "fa": "آموزش یک برنامهٔ تمرینی ورزشی به یک فرد"}},
+        {"id": "S02", "position": 2, "text": {"en": "Help people with personal or emotional problems", "fa": "کمک به افراد در مواجهه با مشکلات شخصی یا عاطفی"}},
+        {"id": "S03", "position": 3, "text": {"en": "Give career guidance to people", "fa": "ارائهٔ راهنمایی شغلی به افراد"}},
+        {"id": "S04", "position": 4, "text": {"en": "Perform rehabilitation therapy", "fa": "انجام خدمات درمانی توان‌بخشی"}},
+        {"id": "S05", "position": 5, "text": {"en": "Do volunteer work at a non-profit organization", "fa": "انجام کار داوطلبانه در یک سازمان غیرانتفاعی"}},
+        {"id": "S06", "position": 6, "text": {"en": "Teach children how to play sports", "fa": "آموزش ورزش به کودکان"}},
+        {"id": "S07", "position": 7, "text": {"en": "Teach sign language to people who are deaf or hard of hearing", "fa": "آموزش زبان اشاره به افراد ناشنوا یا کم‌شنوا"}},
+        {"id": "S08", "position": 8, "text": {"en": "Help conduct a group therapy session", "fa": "کمک به برگزاری جلسهٔ گروه‌درمانی"}},
+        {"id": "S09", "position": 9, "text": {"en": "Take care of children at a day-care center", "fa": "مراقبت از کودکان در مهدکودک"}},
+        {"id": "S10", "position": 10, "text": {"en": "Teach a high-school class", "fa": "تدریس در کلاس دبیرستان"}}
+      ]
+    },
+    {
+      "code": "E", "title": {"fa": "متهور / کارآفرین", "en": "Enterprising"},
+      "questions": [
+        {"id": "E01", "position": 1, "text": {"en": "Buy and sell stocks and bonds", "fa": "خریدوفروش سهام و اوراق قرضه"}},
+        {"id": "E02", "position": 2, "text": {"en": "Manage a retail store", "fa": "مدیریت فروشگاه خرده‌فروشی"}},
+        {"id": "E03", "position": 3, "text": {"en": "Operate a beauty salon or barber shop", "fa": "ادارهٔ سالن زیبایی یا آرایشگاه"}},
+        {"id": "E04", "position": 4, "text": {"en": "Manage a department within a large company", "fa": "مدیریت یک بخش در شرکتی بزرگ"}},
+        {"id": "E05", "position": 5, "text": {"en": "Start your own business", "fa": "راه‌اندازی کسب‌وکار شخصی"}},
+        {"id": "E06", "position": 6, "text": {"en": "Negotiate business contracts", "fa": "مذاکره دربارهٔ قراردادهای تجاری"}},
+        {"id": "E07", "position": 7, "text": {"en": "Represent a client in a lawsuit", "fa": "وکالت یک موکل در دعوای حقوقی"}},
+        {"id": "E08", "position": 8, "text": {"en": "Market a new line of clothing", "fa": "بازاریابی برای یک مجموعهٔ جدید پوشاک"}},
+        {"id": "E09", "position": 9, "text": {"en": "Sell merchandise at a department store", "fa": "فروش کالا در یک فروشگاه بزرگ چندبخشی"}},
+        {"id": "E10", "position": 10, "text": {"en": "Manage a clothing store", "fa": "مدیریت فروشگاه پوشاک"}}
+      ]
+    },
+    {
+      "code": "C", "title": {"fa": "قراردادی / سازمان‌یافته", "en": "Conventional"},
+      "questions": [
+        {"id": "C01", "position": 1, "text": {"en": "Develop a spreadsheet using computer software", "fa": "ساخت صفحه‌گسترده با استفاده از نرم‌افزار رایانه‌ای"}},
+        {"id": "C02", "position": 2, "text": {"en": "Proofread records or forms", "fa": "بازخوانی و اصلاح خطاهای سوابق یا فرم‌ها"}},
+        {"id": "C03", "position": 3, "text": {"en": "Install software across computers on a large network", "fa": "نصب نرم‌افزار روی رایانه‌های یک شبکهٔ بزرگ"}},
+        {"id": "C04", "position": 4, "text": {"en": "Operate a calculator", "fa": "کار با ماشین‌حساب"}},
+        {"id": "C05", "position": 5, "text": {"en": "Keep shipping and receiving records", "fa": "نگهداری سوابق ارسال و دریافت کالا"}},
+        {"id": "C06", "position": 6, "text": {"en": "Calculate the wages of employees", "fa": "محاسبهٔ حقوق و دستمزد کارکنان"}},
+        {"id": "C07", "position": 7, "text": {"en": "Inventory supplies using a hand-held computer", "fa": "ثبت موجودی اقلام با استفاده از رایانهٔ دستی"}},
+        {"id": "C08", "position": 8, "text": {"en": "Record rent payments", "fa": "ثبت پرداخت‌های اجاره"}},
+        {"id": "C09", "position": 9, "text": {"en": "Keep inventory records", "fa": "نگهداری سوابق موجودی کالا"}},
+        {"id": "C10", "position": 10, "text": {"en": "Stamp, sort, and distribute mail for an organization", "fa": "تمبرزدن، دسته‌بندی و توزیع نامه‌ها در یک سازمان"}}
+      ]
+    }
+  ]
+}

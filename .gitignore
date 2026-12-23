@@ -3,10 +3,30 @@ __pycache__/
 *.py[cod]
 
 .env
+.env.*
+!.env.example
+!**/.env.example
 
 .pytest_cache/
 .idea/
 .vscode/
+venv/
+.artifacts/
 
 storage/uploads/*
 !storage/uploads/.gitkeep
+
+# Private reports, generated OCR output, local datasets and databases.
+/uploads/
+storage/processed/
+tests/fixtures/report_reference.json
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.xlsx
+*.xls
+
+# Frontend dependencies and production build output.
+frontend/node_modules/
+frontend/dist/

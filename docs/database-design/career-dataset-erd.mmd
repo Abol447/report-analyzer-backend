@@ -1,0 +1,77 @@
+erDiagram
+    USERS ||--o{ CAREER_SUBMISSIONS : confirms
+    USERS ||--o{ DOCUMENTS : uploads
+    DOCUMENTS ||--o| REPORTS : confirmed_as
+    REPORTS ||--o{ GRADES : contains
+    CAREER_SUBMISSIONS ||--|{ CAREER_SUBMISSION_SKILLS : has
+    CAREER_SUBMISSIONS ||--|{ CAREER_SUBMISSION_LANGUAGES : has
+    CAREER_SUBMISSIONS ||--o{ CAREER_SUBMISSION_CERTIFICATIONS : has
+    CAREER_SUBMISSIONS ||--|{ CAREER_SUBMISSION_INTERESTS : has
+
+    USERS {
+        int id PK
+    }
+    DOCUMENTS {
+        int id PK
+        int user_id FK
+    }
+    REPORTS {
+        int id PK
+        int document_id FK
+    }
+    GRADES {
+        int id PK
+        int report_id FK
+        string subject_name
+        int credits
+        decimal score
+    }
+    CAREER_SUBMISSIONS {
+        bigint id PK
+        int user_id FK
+        int revision
+        int form_version
+        int age
+        enum gender
+        string location
+        enum highest_qualification
+        string stream
+        string current_academic_level
+        decimal average_value
+        decimal average_scale
+        enum preferred_work_style
+        enum work_type_interest
+        enum willing_to_relocate
+        text past_jobs_internships
+        text achievements
+        string target_career_path
+        datetime confirmed_at
+    }
+    CAREER_SUBMISSION_SKILLS {
+        bigint id PK
+        bigint submission_id FK
+        enum category
+        string name
+        string normalized_name
+        int position
+    }
+    CAREER_SUBMISSION_LANGUAGES {
+        bigint id PK
+        bigint submission_id FK
+        string name
+        string normalized_name
+        int position
+    }
+    CAREER_SUBMISSION_CERTIFICATIONS {
+        bigint id PK
+        bigint submission_id FK
+        string title
+        int position
+    }
+    CAREER_SUBMISSION_INTERESTS {
+        bigint id PK
+        bigint submission_id FK
+        string name
+        string normalized_name
+        int position
+    }
